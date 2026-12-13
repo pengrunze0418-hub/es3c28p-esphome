@@ -49,4 +49,5 @@ The original LCD is retained for clock and time display. It is not used as a tou
 
 - Wake word detection runs locally on the ESP32-S3.
 - Speech recognition and response generation are handled by Home Assistant.
-- Actual TTS/STT depend on your Home Assistant host. 
+- Actual TTS/STT depend on your Home Assistant host.
+- Install ESPHome AirPlay Bridge on your Home Assistant host to enable AirPlay on this device with delays. My repository link: https://github.com/pengrunze0418-hub/esphome-airplay-bridge
